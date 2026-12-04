@@ -49,8 +49,8 @@
 
 name: "SRE Agent Docs Readiness"
 on:
-  schedule:
-  - cron: "0 7 * * 4"
+#  schedule:
+#  - cron: "0 7 * * 4"
   workflow_dispatch:
     inputs:
       aw_context:
